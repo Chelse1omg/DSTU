@@ -1,0 +1,16 @@
+rank,organization_name,n_decisions,n_denied,в_А,в_Б
+1,FIRST SAVINGS MORTGAGE CORPORATION,420,7,True,False
+2,FIRST HOME MORTGAGE CORPORATION,402,23,True,True
+3,"Citibank, National Association",247,8,True,False
+4,"Prosperity Home Mortgage, LLC",235,5,True,False
+5,Truist Bank,216,24,True,True
+6,"George Mason Mortgage, LLC",193,7,True,False
+7,"JPMorgan Chase Bank, National Association",185,17,True,True
+8,"Bank of America, National Association",173,39,True,True
+9,"ROCKET MORTGAGE, LLC",171,30,True,True
+10,"Capital Bank, National Association",168,14,True,False
+11,"Wells Fargo Bank, National Association",162,23,False,True
+14,NAVY FEDERAL CREDIT UNION,140,47,False,True
+16,"PNC Bank, National Association",134,21,False,True
+18,"UNITED WHOLESALE MORTGAGE, LLC",119,18,False,True
+29,"Fulton Bank, National Association",69,24,False,True
